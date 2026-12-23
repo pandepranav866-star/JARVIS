@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "JARVIS Personal AI Assistant",
+  "short_name": "JARVIS",
+  "description": "Personal JARVIS AI assistant interface",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061326",
+  "theme_color": "#061326",
+  "icons": [
+    {
+      "src": "icons/jarvis.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
